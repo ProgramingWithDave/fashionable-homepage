@@ -1,0 +1,45 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Adding black and gray gradient shades with abstract shapes for depth -->
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:0.08" />
+      <stop offset="50%" style="stop-color:#3a3a3a;stop-opacity:0.05" />
+      <stop offset="100%" style="stop-color:#666666;stop-opacity:0.03" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:0.06" />
+      <stop offset="100%" style="stop-color:#4a4a4a;stop-opacity:0.04" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background abstract shapes with gradients -->
+  <ellipse cx="150" cy="150" rx="120" ry="80" fill="url(#grad1)" opacity="0.3"/>
+  <ellipse cx="650" cy="200" rx="100" ry="140" fill="url(#grad2)" opacity="0.25"/>
+  <ellipse cx="400" cy="500" rx="150" ry="100" fill="url(#grad1)" opacity="0.2"/>
+  
+  <!-- Curved lines with varying opacity -->
+  <g>
+    <path d="M50 50 Q200 150, 400 100 T700 200" stroke="#000000" stroke-width="2" fill="none" opacity="0.15"/>
+    <path d="M100 150 Q250 250, 450 200 T750 300" stroke="#2a2a2a" stroke-width="2" fill="none" opacity="0.12"/>
+    <path d="M0 250 Q150 350, 350 300 T650 400" stroke="#1a1a1a" stroke-width="2" fill="none" opacity="0.1"/>
+    <path d="M75 350 Q225 450, 425 400 T725 500" stroke="#3a3a3a" stroke-width="2" fill="none" opacity="0.08"/>
+    <path d="M25 450 Q175 550, 375 500 T675 600" stroke="#000000" stroke-width="2" fill="none" opacity="0.06"/>
+    <path d="M125 550 Q275 650, 475 600 T775 700" stroke="#4a4a4a" stroke-width="2" fill="none" opacity="0.05"/>
+  </g>
+  
+  <!-- Decorative dots with gray shades -->
+  <circle cx="100" cy="100" r="4" fill="#000000" opacity="0.15"/>
+  <circle cx="300" cy="200" r="3" fill="#2a2a2a" opacity="0.12"/>
+  <circle cx="500" cy="150" r="4" fill="#1a1a1a" opacity="0.1"/>
+  <circle cx="200" cy="300" r="3" fill="#3a3a3a" opacity="0.08"/>
+  <circle cx="400" cy="350" r="5" fill="#000000" opacity="0.15"/>
+  <circle cx="600" cy="450" r="3" fill="#4a4a4a" opacity="0.1"/>
+  <circle cx="150" cy="500" r="4" fill="#2a2a2a" opacity="0.12"/>
+  <circle cx="450" cy="550" r="3" fill="#1a1a1a" opacity="0.08"/>
+  <circle cx="700" cy="600" r="4" fill="#000000" opacity="0.1"/>
+  
+  <!-- Additional decorative elements -->
+  <circle cx="250" cy="450" r="2" fill="#5a5a5a" opacity="0.06"/>
+  <circle cx="550" cy="300" r="2" fill="#3a3a3a" opacity="0.08"/>
+  <circle cx="350" cy="600" r="2" fill="#1a1a1a" opacity="0.1"/>
+</svg>
